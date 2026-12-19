@@ -1,0 +1,12 @@
+# Auto-generated runtime caches (world_v1.bin is 273 MB, exceeds GitHub 100 MB limit)
+assets/cache/
+*.raw
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS / editor temp files
+.DS_Store
+Thumbs.db
